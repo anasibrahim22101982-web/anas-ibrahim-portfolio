@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="doc-title">أنس إبراهيم — بورتفوليو طالب ثانوي</title>
+  <meta
+    id="doc-description"
+    name="description"
+    content="الملف الشخصي والأكاديمي لأنس إبراهيم (Anas Ibrahim)، طالب بالصف الأول الثانوي بمدرسة EGLS في الجيزة."
+  />
+  <meta name="theme-color" content="#0E0E0D" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23191816' stroke='%23d4a259' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d4a259' font-family='Georgia,serif' font-size='26' font-weight='700'%3EA%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Editorial Bilingual Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile grain layer for editorial warmth -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <!-- Reading progress hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-mark" id="brand-initials" aria-hidden="true">أ.إ</span>
+        <span class="brand-name" id="brand-name">أنس إبراهيم</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-nav="about">عنّي</a>
+        <a href="#projects" class="nav-link" data-nav="projects">المشاريع</a>
+        <a href="#achievements" class="nav-link" data-nav="achievements">الإنجازات</a>
+        <a href="#activities" class="nav-link" data-nav="activities">الأنشطة</a>
+        <a href="#contact" class="nav-link" data-nav="contact">تواصل معي</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language"
+        >
+          EN
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-link" data-nav="about">عنّي</a>
+        <a href="#projects" class="mobile-link" data-nav="projects">المشاريع</a>
+        <a href="#achievements" class="mobile-link" data-nav="achievements">الإنجازات</a>
+        <a href="#activities" class="mobile-link" data-nav="activities">الأنشطة</a>
+        <a href="#contact" class="mobile-link" data-nav="contact">تواصل معي</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="hero-kicker" id="hero-kicker">الصف الأول الثانوي · مدرسة EGLS · الجيزة</p>
+
+          <h1 class="hero-headline" id="hero-headline">
+            <span id="hero-line-1">أنس إبراهيم،</span>
+            <em id="hero-line-2">شغف بالتعلّم وبناء الأفكار.</em>
+          </h1>
+
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-primary-cta">
+              <span>استعرض المشاريع</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost" id="hero-secondary-cta">تواصل معي</a>
+            <button type="button" class="btn btn-text" id="print-cv-btn">طباعة / حفظ PDF</button>
+          </div>
+        </div>
+
+        <figure class="hero-portrait reveal">
+          <div class="portrait-frame">
+            <img
+              id="hero-portrait-img"
+              src="./assets/anas_portrait.jpg"
+              alt="أنس إبراهيم"
+              width="800"
+              height="800"
+              loading="eager"
+            />
+          </div>
+          <figcaption class="portrait-caption">
+            <span id="portrait-caption-text">أنس إبراهيم — الجيزة، 2026</span>
+            <span class="mono" id="portrait-year">2029</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Compact Editorial Metrics Strip -->
+      <div class="container">
+        <div class="stats-strip reveal" id="stats-strip" role="list"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono" id="about-index">01</span>
+          <h2 class="section-title" id="about-title">نبذة عنّي</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead" id="about-lead"></p>
+            <div class="about-body" id="about-paragraphs"></div>
+          </div>
+
+          <aside class="facts-panel reveal" aria-labelledby="facts-title">
+            <h3 class="facts-heading" id="facts-title">ملف أكاديمي سريع</h3>
+            <dl class="facts-list" id="facts-list"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-elevated" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-index mono" id="projects-index">02</span>
+            <h2 class="section-title" id="projects-title">الأعمال والمشاريع</h2>
+            <p class="section-subtitle" id="projects-subtitle"></p>
+          </div>
+
+          <div
+            class="filter-bar"
+            id="project-filters"
+            role="tablist"
+            aria-label="Project categories"
+          ></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono" id="achievements-index">03</span>
+          <h2 class="section-title" id="achievements-title">الإنجازات والتكريمات</h2>
+          <p class="section-subtitle" id="achievements-subtitle"></p>
+        </div>
+
+        <ol class="ledger-list" id="achievements-list"></ol>
+      </div>
+    </section>
+
+    <!-- Activities & Skills Section -->
+    <section class="section section-elevated" id="activities" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono" id="activities-index">04</span>
+          <h2 class="section-title" id="activities-title">الأنشطة والتطوّع</h2>
+          <p class="section-subtitle" id="activities-subtitle"></p>
+        </div>
+
+        <div class="activities-grid" id="activities-grid"></div>
+
+        <!-- Skills Index inside the same calm cadence -->
+        <div class="skills-block reveal" aria-labelledby="skills-title">
+          <div class="skills-header">
+            <span class="section-index mono" id="skills-index">05</span>
+            <h3 class="skills-title" id="skills-title">المهارات والأدوات</h3>
+          </div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-index mono" id="contact-index">06</span>
+          <h2 class="contact-headline" id="contact-title">لنتواصل.</h2>
+          <p class="contact-lead" id="contact-lead"></p>
+
+          <div class="contact-direct">
+            <span class="contact-meta-label" id="contact-email-label">البريد الإلكتروني</span>
+            <div class="email-row">
+              <a href="mailto:anas.ibrahim@example.com" class="email-link mono" id="contact-email-link">
+                anas.ibrahim@example.com
+              </a>
+              <button type="button" class="copy-btn" id="copy-email-btn">نسخ</button>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <span class="contact-meta-label" id="contact-socials-label">روابط خارجية</span>
+            <ul class="social-list" id="social-list"></ul>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="input-name" id="label-name">الاسم</label>
+            <input type="text" id="input-name" name="name" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="input-email" id="label-email">البريد الإلكتروني</label>
+            <input type="email" id="input-email" name="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="input-message" id="label-message">الرسالة</label>
+            <textarea id="input-message" name="message" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+            إرسال عبر البريد
+          </button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span id="footer-copy">© 2026</span>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <span id="footer-note">بيانات تجريبية قابلة للتعديل من ملف data.js</span>
+      </div>
+      <a href="#top" class="back-to-top" id="back-to-top">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close">
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-meta-top">
+          <span class="mono modal-number" id="modal-number">01</span>
+          <span class="modal-category" id="modal-category"></span>
+          <span class="mono modal-year" id="modal-year"></span>
+        </div>
+
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-role" id="modal-role"></p>
+        <p class="modal-description" id="modal-description"></p>
+
+        <div class="modal-section">
+          <h4 class="modal-subtitle" id="modal-highlights-label">أبرز النتائج</h4>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="modal-subtitle" id="modal-tools-label">الأدوات والتقنيات</h4>
+          <ul class="modal-tools" id="modal-tools"></ul>
+        </div>
+
+        <div class="modal-links" id="modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

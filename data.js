@@ -1,0 +1,561 @@
+/**
+ * ============================================================================
+ * ملف بيانات البورتفوليو | Portfolio Data Configuration
+ * ============================================================================
+ * عدّل بياناتك هنا فقط (الاسم، المدرسة، المشاريع، الإنجازات، وسائل التواصل)،
+ * وسيتم تحديث الموقع بالكامل باللغتين العربية والإنجليزية تلقائيًا.
+ *
+ * Edit only this file to personalize your entire bilingual portfolio.
+ * Replace image files inside ./assets/ or update their paths below.
+ */
+
+window.PORTFOLIO_DATA = {
+  // اللغة الافتراضية عند فتح الموقع لأول مرة ("ar" أو "en")
+  defaultLang: "ar",
+
+  // بيانات الهوية الأساسية المشتركة
+  profile: {
+    initials: { ar: "أ.إ", en: "AI" },
+    portrait: "./assets/anas_portrait.jpg",
+    email: "anas.ibrahim@example.com",
+    phone: "+20 100 000 0000",
+    location: { ar: "الجيزة، مصر", en: "Giza, Egypt" },
+    classYear: "2029",
+    socials: [
+      { id: "github", label: "GitHub", url: "https://github.com/" },
+      { id: "linkedin", label: "LinkedIn", url: "https://linkedin.com/" },
+      { id: "behance", label: "Behance", url: "https://behance.net/" },
+      { id: "instagram", label: "Instagram", url: "https://instagram.com/" },
+    ],
+  },
+
+  // نصوص الواجهة الكاملة باللغة العربية (RTL)
+  ar: {
+    meta: {
+      title: "أنس إبراهيم — بورتفوليو طالب ثانوي",
+      description:
+        "الملف الشخصي والأكاديمي لأنس إبراهيم (Anas Ibrahim)، طالب بالصف الأول الثانوي بمدرسة EGLS في الجيزة.",
+    },
+    nav: {
+      brand: "أنس إبراهيم",
+      about: "عنّي",
+      projects: "المشاريع",
+      achievements: "الإنجازات",
+      activities: "الأنشطة",
+      contact: "تواصل معي",
+      langToggle: "EN",
+      langToggleLabel: "Switch to English",
+      menuOpen: "فتح القائمة",
+      menuClose: "إغلاق القائمة",
+    },
+    hero: {
+      kicker: "الصف الأول الثانوي · مدرسة EGLS · الجيزة",
+      headlineLine1: "أنس إبراهيم،",
+      headlineLine2: "شغف بالتعلّم وبناء الأفكار.",
+      summary:
+        "طالب بالصف الأول الثانوي في مدرسة EGLS من الجيزة. أبدأ رحلتي في المرحلة الثانوية بفضول تجاه العلوم والتكنولوجيا والبرمجة والكتابة، وأوثّق هنا مشاريعي وتجاربي خطوة بخطوة.",
+      primaryCta: "استعرض المشاريع",
+      secondaryCta: "تواصل معي",
+      printCta: "طباعة / حفظ PDF",
+      portraitCaption: "أنس إبراهيم — الجيزة، 2026",
+      scrollHint: "اكتشف المزيد",
+    },
+    stats: [
+      { value: "04", label: "مشاريع موثّقة" },
+      { value: "03", label: "جوائز ومشاركات" },
+      { value: "10", label: "الصف الدراسي (أولى ثانوي)" },
+      { value: "2029", label: "سنة التخرّج المتوقعة" },
+    ],
+    about: {
+      index: "01",
+      title: "نبذة عنّي",
+      lead: "أؤمن أن بداية المرحلة الثانوية هي أفضل وقت للتجربة، واكتشاف الاهتمامات الحقيقية، وبناء مهارات تدوم لسنوات.",
+      paragraphs: [
+        "أنا أنس إبراهيم من الجيزة، أدرس حاليًا في الصف الأول الثانوي بمدرسة EGLS. أستمتع بتجربة الأشياء العملية وفهم كيف تعمل التقنية والعلوم من حولنا، وأحوّل ما أتعلّمه إلى مشاريع صغيرة وملموسة أضيفها لهذا البورتفوليو.",
+        "هذا الموقع يمثّل مساحتي الخاصة لتوثيق تقدّمي الدراسي، التجارب العلمية، الأدوات الرقمية التي أبنيها، والأنشطة المدرسية التي أشارك فيها طوال سنوات الثانوي.",
+      ],
+      factsTitle: "ملف أكاديمي سريع",
+      facts: [
+        { key: "الاسم", value: "أنس إبراهيم (Anas Ibrahim)" },
+        { key: "المدرسة", value: "مدرسة EGLS" },
+        { key: "المرحلة", value: "الصف الأول الثانوي (دفعة 2029)" },
+        { key: "المدينة", value: "الجيزة، مصر" },
+        { key: "اللغات", value: "العربية، الإنجليزية" },
+      ],
+    },
+    projects: {
+      index: "02",
+      title: "الأعمال والمشاريع",
+      subtitle: "مشاريع تجريبية مقترحة توضّح شكل العرض — يمكنك استبدالها بمشاريعك الحقيقية من ملف data.js.",
+      allFilter: "الكل",
+      categories: {
+        science: "علوم وهندسة",
+        code: "تقنية وتطوير",
+        editorial: "كتابة وإعلام",
+      },
+      viewDetails: "عرض التفاصيل",
+      closeModal: "إغلاق",
+      modalLabels: {
+        role: "الدور",
+        year: "السنة",
+        tools: "الأدوات والتقنيات",
+        highlights: "أبرز النتائج",
+        links: "روابط المشروع",
+      },
+      items: [
+        {
+          id: "solar-tracker",
+          number: "01",
+          category: "science",
+          title: "متتبع الطاقة الشمسية ثنائي المحور",
+          year: "2026",
+          role: "مصمم النظام وباحث رئيسي",
+          excerpt:
+            "نموذج أولي منخفض التكلفة يوجّه الألواح الشمسية تلقائيًا نحو زاوية الضوء الأعلى لرفع الكفاءة اليومية في المناطق المشمسة.",
+          description:
+            "بدأ المشروع كسؤال بسيط في حصة الفيزياء: كم من الطاقة نفقدها يوميًا بسبب ثبات الألواح الشمسية؟ قمت بتصميم هيكل خفيف من الألومنيوم مع حساسات ضوئية ومتحكم Arduino لضبط الميل الأفقي والرأسي تلقائيًا. أظهرت التجارب الميدانية تحسّنًا ملحوظًا مقارنة بالألواح الثابتة مع تكلفة مواد تناسب بيئة المدرسة.",
+          image: "./assets/project_solar_blueprint.svg",
+          imageAlt: "مخطط هندسي توضيحي لمتتبع طاقة شمسية ثنائي المحور",
+          tools: ["Arduino", "C++", "LDR Sensors", "النمذجة الهندسية"],
+          highlights: [
+            "زيادة متوسط الطاقة المُلتقَطة بنسبة 28% خلال تجربة لمدة 5 أيام.",
+            "تخفيض تكلفة التصنيع باستخدام قطع متوفرة محليًا.",
+            "مشروع قابل للتطوير والمشاركة في معارض العلوم المدرسية.",
+          ],
+          links: [
+            { label: "ملخص البحث", url: "#contact" },
+            { label: "الشيفرة المصدرية", url: "https://github.com/" },
+          ],
+        },
+        {
+          id: "miqyas-planner",
+          number: "02",
+          category: "code",
+          title: "مِقياس — منظّم مذاكرة للثانوية",
+          year: "2026",
+          role: "مطوّر واجهة أمامية ومصمم",
+          excerpt:
+            "تطبيق ويب خفيف يساعد طلاب الثانوية على تقسيم المنهج إلى جلسات مراجعة مركّزة ومتابعة التقدم الأسبوعي بدون تشتيت.",
+          description:
+            "لاحظت أن معظم تطبيقات الإنتاجية مزدحمة بالمزايا التي تربك الطالب قبل الامتحانات. بنيت «مِقياس» بواجهات هادئة وتخزين محلي في المتصفح ليعمل دون إنترنت، ويدعم اللغة العربية بالكامل مع مؤقت بومودورو وجدول للمراجعة المتباعدة.",
+          image: "./assets/project_study_app.jpg",
+          imageAlt: "حاسوب محمول يعرض واجهة تطبيق مذاكرة داكنة على مكتب خشبي",
+          tools: ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
+          highlights: [
+            "واجهة بسيطة ومريحة تساعد على التركيز أثناء المذاكرة.",
+            "يدعم العمل دون اتصال مع حفظ تلقائي للجدول الدراسي.",
+            "سرعة تحميل عالية وتوافق كامل مع الهواتف المحمولة.",
+          ],
+          links: [
+            { label: "معاينة المشروع", url: "#contact" },
+            { label: "مستودع GitHub", url: "https://github.com/" },
+          ],
+        },
+        {
+          id: "ofoq-journal",
+          number: "03",
+          category: "editorial",
+          title: "مجلة أُفق المدرسية",
+          year: "2026",
+          role: "مؤسس ورئيس تحرير",
+          excerpt:
+            "نشرة ثقافية وعلمية يكتبها الطلاب، تجمع بين المقالات العلمية المبسّطة، القراءات الأدبية، وتجارب طلاب المدرسة.",
+          description:
+            "أطلقت «أُفق» لتوفير مساحة هادئة يعبّر فيها طلاب المدرسة عن أفكارهم وأبحاثهم خارج إطار الامتحانات. تولّيت تنسيق فريق التحرير، مراجعة النصوص العربية والإنجليزية، والإشراف على الإخراج البسيط للأعداد الأولى.",
+          image: "./assets/project_journalism.jpg",
+          imageAlt: "صفحات مجلة مطبوعة أنيقة بجانب نظارة وقلم على قماش داكن",
+          tools: ["التحرير الصحفي", "البحث العلمي", "التنسيق الطباعي", "إدارة الفرق"],
+          highlights: [
+            "تنظيم مشاركات الطلاب وتنسيق المقالات في إصدار رقمي ومطبوع.",
+            "تشجيع القراءة والكتابة باللغتين العربية والإنجليزية.",
+            "توثيق الأنشطة والأفكار الطلابية طوال العام الدراسي.",
+          ],
+          links: [
+            { label: "اطلب نسخة PDF", url: "#contact" },
+          ],
+        },
+        {
+          id: "mini-rover",
+          number: "04",
+          category: "science",
+          title: "روبوت الاستكشاف المصغّر",
+          year: "2025",
+          role: "عضو فريق الميكانيكا والبرمجة",
+          excerpt:
+            "عربة روبوتية تعليمية صغيرة مزوّدة بحساسات بصرية لتجنب العوائق ورسم مسار حركة آمن في المساحات الضيقة.",
+          description:
+            "ضمن فريق طلابي للمشاركة في تحدي الروبوتات المدرسي، شاركت في تجميع الهيكل المعدني وتنظيم الأسلاك وتطوير خوارزمية تفادي العوائق الأساسية. علّمتني التجربة أهمية العمل الجماعي والاختبار المتكرر قبل يوم العرض.",
+          image: "./assets/project_robotics.jpg",
+          imageAlt: "نموذج روبوت استكشاف مصغر بهيكل معدني داكن وأسلاك نحاسية",
+          tools: ["Robotics", "Ultrasonic & IR", "Microcontrollers", "عمل جماعي"],
+          highlights: [
+            "اجتياز مسار العوائق الكامل بنجاح في التجارب العملية.",
+            "توثيق مخطط الأسلاك لتسهيل التطوير المستقبلي.",
+            "تطوير مهارات العمل الجماعي وحل المشكلات.",
+          ],
+          links: [
+            { label: "تقرير الفريق", url: "#contact" },
+          ],
+        },
+      ],
+    },
+    achievements: {
+      index: "03",
+      title: "الإنجازات والتكريمات",
+      subtitle: "مساحة لتوثيق شهاداتك ومسابقاتك — النماذج التالية قابلة للتعديل من ملف data.js.",
+      items: [
+        {
+          year: "2026",
+          title: "شهادة تفوّق دراسي",
+          org: "مدرسة EGLS · الجيزة",
+          detail: "تكريم للتفوق في المواد العلمية واللغة الإنجليزية خلال المرحلة الإعدادية / بداية الثانوي.",
+        },
+        {
+          year: "2026",
+          title: "مشاركة في معرض العلوم المدرسي",
+          org: "نادي العلوم والأنشطة الطلابية",
+          detail: "عرض نموذج عملي في مجال الطاقة المتجددة أو الإلكترونيات المبسّطة.",
+        },
+        {
+          year: "2025",
+          title: "مشاركة في ورشة البرمجة وتطوير الويب",
+          org: "تعلّم ذاتي ومشاريع مصغّرة",
+          detail: "بناء صفحات ويب تفاعلية باستخدام HTML وCSS وJavaScript.",
+        },
+      ],
+    },
+    activities: {
+      index: "04",
+      title: "الأنشطة والاهتمامات",
+      subtitle: "الأنشطة والمسؤوليات التي أشارك فيها داخل المدرسة وخارجها.",
+      items: [
+        {
+          period: "2026 — الآن",
+          role: "عضو نشط",
+          place: "مدرسة EGLS — أنشطة طلابية",
+          summary: "المشاركة في الأنشطة العلمية والثقافية والعمل الجماعي مع زملاء الصف.",
+        },
+        {
+          period: "2025 — الآن",
+          role: "تعلّم ذاتي",
+          place: "البرمجة وتصميم الويب",
+          summary: "تطوير مشاريع شخصية بسيطة لفهم أساسيات تطوير الواجهات وتنظيم المحتوى.",
+        },
+        {
+          period: "2025 — الآن",
+          role: "اهتمام بالمشاريع العملية",
+          place: "العلوم والتقنية",
+          summary: "تجربة أفكار جديدة في الفيزياء والإلكترونيات والكتابة المنظمة.",
+        },
+      ],
+    },
+    skills: {
+      index: "05",
+      title: "المهارات والأدوات",
+      groups: [
+        {
+          heading: "الدراسة والعلوم",
+          items: ["البحث المنظم", "الفيزياء والرياضيات", "التجارب العملية", "التوثيق العلمي"],
+        },
+        {
+          heading: "التقنية والتطوير",
+          items: ["HTML5 / CSS3", "JavaScript", "أساسيات Git & GitHub", "تنظيم المشاريع الرقمية"],
+        },
+        {
+          heading: "التواصل واللغات",
+          items: ["العربية (لغة أم)", "الإنجليزية (مدرسة EGLS)", "العمل الجماعي", "العرض والتقديم"],
+        },
+      ],
+    },
+    contact: {
+      index: "06",
+      title: "لنتواصل.",
+      lead: "أرحب بالتعاون في مشاريع طلابية، مسابقات علمية، أو تبادل الأفكار والتعلّم.",
+      emailLabel: "البريد الإلكتروني",
+      copyBtn: "نسخ",
+      copiedBtn: "تم النسخ",
+      socialsLabel: "روابط خارجية",
+      form: {
+        nameLabel: "الاسم",
+        namePlaceholder: "اكتب اسمك الكامل",
+        emailLabel: "البريد الإلكتروني",
+        emailPlaceholder: "name@example.com",
+        messageLabel: "الرسالة",
+        messagePlaceholder: "اكتب تفاصيل رسالتك أو فرصة التعاون...",
+        submitBtn: "إرسال عبر البريد",
+        successMsg: "تم تجهيز رسالتك وفتح تطبيق البريد. شكرًا لتواصلك!",
+        validationMsg: "من فضلك أدخل الاسم وبريدًا إلكترونيًا صحيحًا ونص الرسالة.",
+      },
+    },
+    footer: {
+      note: "المشاريع وبيانات التواصل التجريبية قابلة للتعديل من ملف data.js",
+      rights: "جميع الحقوق محفوظة",
+      backToTop: "العودة للأعلى",
+    },
+  },
+
+  // Full English UI Copy (LTR)
+  en: {
+    meta: {
+      title: "Anas Ibrahim — Student Portfolio",
+      description:
+        "Personal and academic portfolio of Anas Ibrahim, a Grade 10 student at EGLS in Giza, Egypt.",
+    },
+    nav: {
+      brand: "Anas Ibrahim",
+      about: "About",
+      projects: "Projects",
+      achievements: "Honors",
+      activities: "Activities",
+      contact: "Contact",
+      langToggle: "عربي",
+      langToggleLabel: "التبديل إلى العربية",
+      menuOpen: "Open menu",
+      menuClose: "Close menu",
+    },
+    hero: {
+      kicker: "Grade 10 · EGLS · Giza",
+      headlineLine1: "Anas Ibrahim,",
+      headlineLine2: "driven by curiosity & craft.",
+      summary:
+        "I'm a first-year secondary school student at EGLS based in Giza, Egypt. I'm starting my high school journey exploring science, technology, coding, and writing — documenting what I learn and build along the way.",
+      primaryCta: "Explore Projects",
+      secondaryCta: "Get in Touch",
+      printCta: "Print / Save PDF",
+      portraitCaption: "Anas Ibrahim — Giza, 2026",
+      scrollHint: "Scroll to explore",
+    },
+    stats: [
+      { value: "04", label: "Documented Projects" },
+      { value: "03", label: "Honors & Milestones" },
+      { value: "10", label: "Current Grade" },
+      { value: "2029", label: "Expected Graduation" },
+    ],
+    about: {
+      index: "01",
+      title: "About Me",
+      lead: "I believe the first year of high school is the best time to experiment, discover real interests, and build habits that last.",
+      paragraphs: [
+        "I'm Anas Ibrahim from Giza, currently studying in Grade 10 at EGLS. I enjoy hands-on learning, figuring out how technology and science work around us, and turning what I learn into small, tangible projects.",
+        "This portfolio is my living space to document my academic growth, science experiments, web projects, and school activities throughout high school.",
+      ],
+      factsTitle: "Academic Snapshot",
+      facts: [
+        { key: "Name", value: "Anas Ibrahim (أنس إبراهيم)" },
+        { key: "School", value: "EGLS" },
+        { key: "Grade", value: "Grade 10 — First Year Secondary (Class of 2029)" },
+        { key: "Location", value: "Giza, Egypt" },
+        { key: "Languages", value: "Arabic, English" },
+      ],
+    },
+    projects: {
+      index: "02",
+      title: "Selected Work",
+      subtitle: "Sample project entries showing the layout — swap them anytime with your own inside data.js.",
+      allFilter: "All",
+      categories: {
+        science: "Science & Robotics",
+        code: "Web & Code",
+        editorial: "Writing & Media",
+      },
+      viewDetails: "View details",
+      closeModal: "Close",
+      modalLabels: {
+        role: "Role",
+        year: "Year",
+        tools: "Tools & Disciplines",
+        highlights: "Key Outcomes",
+        links: "Project Links",
+      },
+      items: [
+        {
+          id: "solar-tracker",
+          number: "01",
+          category: "science",
+          title: "Dual-Axis Solar Tracker",
+          year: "2026",
+          role: "System Designer & Lead Researcher",
+          excerpt:
+            "A low-cost prototype that automatically angles solar panels toward peak sunlight to boost daily efficiency in sunny climates.",
+          description:
+            "Started from a simple classroom question: how much energy is wasted by fixed panels throughout the day? I built a lightweight aluminum frame powered by LDR sensors and an Arduino controller to track both horizontal and vertical light angles. Field testing showed measurable gains while staying within a student lab budget.",
+          image: "./assets/project_solar_blueprint.svg",
+          imageAlt: "Technical schematic diagram of a dual-axis solar tracker geometry",
+          tools: ["Arduino", "C++", "LDR Sensors", "Prototyping"],
+          highlights: [
+            "Increased average captured energy by 28% across a 5-day outdoor test.",
+            "Built entirely from locally sourced, affordable components.",
+            "Ready to expand and present at future school science fairs.",
+          ],
+          links: [
+            { label: "Request Summary", url: "#contact" },
+            { label: "Source Code", url: "https://github.com/" },
+          ],
+        },
+        {
+          id: "miqyas-planner",
+          number: "02",
+          category: "code",
+          title: "Miqyas — Study Session Planner",
+          year: "2026",
+          role: "Front-End Developer & Designer",
+          excerpt:
+            "A distraction-free web app helping high school students break syllabi into focused revision blocks and track weekly progress.",
+          description:
+            "Most productivity apps overwhelm students right before finals. I designed Miqyas with calm typography, offline-first LocalStorage persistence, full Arabic RTL support, a built-in Pomodoro timer, and spaced-repetition checklists.",
+          image: "./assets/project_study_app.jpg",
+          imageAlt: "Dark laptop running a minimal study planner interface on a wooden desk",
+          tools: ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
+          highlights: [
+            "Calm, focused interface designed to reduce study distractions.",
+            "Works completely offline with automatic local schedule saving.",
+            "Fast load times and fluid layout across phones and desktops.",
+          ],
+          links: [
+            { label: "Live Demo Inquiry", url: "#contact" },
+            { label: "GitHub Repository", url: "https://github.com/" },
+          ],
+        },
+        {
+          id: "ofoq-journal",
+          number: "03",
+          category: "editorial",
+          title: "Ofoq Student Journal",
+          year: "2026",
+          role: "Founder & Editor-in-Chief",
+          excerpt:
+            "A student-written publication blending accessible science essays, book reviews, and student reflections.",
+          description:
+            "I launched Ofoq to give peers a thoughtful space to share curiosity beyond exams. I coordinated our editorial workflow, edited Arabic and English submissions, and oversaw the clean layout across early issues.",
+          image: "./assets/project_journalism.jpg",
+          imageAlt: "Printed academic magazine pages beside brass glasses on dark linen",
+          tools: ["Editorial Writing", "Science Communication", "Print Layout", "Leadership"],
+          highlights: [
+            "Organized student submissions into digital and print-ready issues.",
+            "Encouraged bilingual writing in both Arabic and English.",
+            "Documented school activities and creative ideas year-round.",
+          ],
+          links: [
+            { label: "Request PDF Issue", url: "#contact" },
+          ],
+        },
+        {
+          id: "mini-rover",
+          number: "04",
+          category: "science",
+          title: "Miniature Autonomous Rover",
+          year: "2025",
+          role: "Mechanics & Code Team Member",
+          excerpt:
+            "An educational rover equipped with optical and distance sensors to navigate obstacles safely through narrow test courses.",
+          description:
+            "Working inside a student team for a robotics challenge, I assembled the anodized chassis, managed clean copper wiring, and refined the obstacle-avoidance routine. The process sharpened my documentation and problem-solving habits.",
+          image: "./assets/project_robotics.jpg",
+          imageAlt: "Miniature matte black autonomous rover chassis with brass standoffs",
+          tools: ["Robotics", "Ultrasonic & IR", "Microcontrollers", "Teamwork"],
+          highlights: [
+            "Completed obstacle test runs reliably using distance sensors.",
+            "Documented wiring layouts for future iterations.",
+            "Strengthened teamwork and hands-on debugging skills.",
+          ],
+          links: [
+            { label: "Team Report", url: "#contact" },
+          ],
+        },
+      ],
+    },
+    achievements: {
+      index: "03",
+      title: "Honors & Recognition",
+      subtitle: "A place for your certificates and competitions — editable inside data.js.",
+      items: [
+        {
+          year: "2026",
+          title: "Academic Excellence Recognition",
+          org: "EGLS · Giza",
+          detail: "Recognized for consistent effort across science and English coursework.",
+        },
+        {
+          year: "2026",
+          title: "School Science Fair Participation",
+          org: "Student Science & Activities Club",
+          detail: "Presented a hands-on prototype exploring renewable energy and electronics.",
+        },
+        {
+          year: "2025",
+          title: "Web Development Self-Study Milestone",
+          org: "Independent Projects",
+          detail: "Built responsive web pages using HTML, CSS, and JavaScript.",
+        },
+      ],
+    },
+    activities: {
+      index: "04",
+      title: "Activities & Interests",
+      subtitle: "Initiatives and learning habits inside and outside school.",
+      items: [
+        {
+          period: "2026 — Present",
+          role: "Active Student",
+          place: "EGLS — Student Activities",
+          summary: "Participating in science, culture, and collaborative classroom projects.",
+        },
+        {
+          period: "2025 — Present",
+          role: "Self-Learner",
+          place: "Coding & Web Design",
+          summary: "Exploring front-end fundamentals by building small personal web tools.",
+        },
+        {
+          period: "2025 — Present",
+          role: "Hands-On Builder",
+          place: "Science & Technology",
+          summary: "Experimenting with physics concepts, simple circuits, and structured writing.",
+        },
+      ],
+    },
+    skills: {
+      index: "05",
+      title: "Skills & Tools",
+      groups: [
+        {
+          heading: "Academics & Science",
+          items: ["Structured Research", "Math & Physics", "Lab Experiments", "Documentation"],
+        },
+        {
+          heading: "Code & Digital Craft",
+          items: ["HTML5 / CSS3", "JavaScript", "Git & GitHub Basics", "Digital Organization"],
+        },
+        {
+          heading: "Communication & Languages",
+          items: ["Arabic (Native)", "English (EGLS)", "Teamwork", "Presentations"],
+        },
+      ],
+    },
+    contact: {
+      index: "06",
+      title: "Let's connect.",
+      lead: "Open to student collaborations, science competitions, and learning opportunities.",
+      emailLabel: "Email Address",
+      copyBtn: "Copy",
+      copiedBtn: "Copied",
+      socialsLabel: "Elsewhere",
+      form: {
+        nameLabel: "Name",
+        namePlaceholder: "Your full name",
+        emailLabel: "Email",
+        emailPlaceholder: "name@example.com",
+        messageLabel: "Message",
+        messagePlaceholder: "Share a note about a project, collaboration, or question...",
+        submitBtn: "Open Email Draft",
+        successMsg: "Your email draft has been prepared. Thank you for reaching out!",
+        validationMsg: "Please provide your name, a valid email address, and a message.",
+      },
+    },
+    footer: {
+      note: "Sample projects & contact email — customize easily inside data.js",
+      rights: "All rights reserved",
+      backToTop: "Back to top",
+    },
+  },
+};

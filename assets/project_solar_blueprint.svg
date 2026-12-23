@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Dual-Axis Solar Tracker Schematic">
+  <defs>
+    <radialGradient id="glow" cx="62%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#D4A259" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#D4A259" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#141412" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161614"/>
+      <stop offset="50%" stop-color="#121210"/>
+      <stop offset="100%" stop-color="#191815"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#272520"/>
+      <stop offset="100%" stop-color="#191815"/>
+    </linearGradient>
+    <linearGradient id="rayGrad" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A259" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#D4A259" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+
+  <!-- Fine editorial frame -->
+  <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#F2EFE9" stroke-opacity="0.11" stroke-width="1"/>
+  <rect x="46" y="46" width="1188" height="628" fill="none" stroke="#F2EFE9" stroke-opacity="0.05" stroke-width="1"/>
+
+  <!-- Azimuth / elevation circular protractors -->
+  <g transform="translate(590, 445)">
+    <circle r="295" fill="none" stroke="#F2EFE9" stroke-opacity="0.07" stroke-width="1"/>
+    <circle r="245" fill="none" stroke="#D4A259" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 7"/>
+    <circle r="195" fill="none" stroke="#F2EFE9" stroke-opacity="0.08" stroke-width="1"/>
+    <!-- Elevation arc -->
+    <path d="M -245 0 A 245 245 0 0 1 173 -173" fill="none" stroke="#D4A259" stroke-opacity="0.58" stroke-width="1.5"/>
+    <!-- Ground horizon -->
+    <line x1="-340" y1="0" x2="360" y2="0" stroke="#F2EFE9" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="0" y1="-315" x2="0" y2="120" stroke="#F2EFE9" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="3 6"/>
+
+    <!-- Degree tick marks -->
+    <g stroke="#F2EFE9" stroke-opacity="0.22" stroke-width="1">
+      <line x1="-295" y1="0" x2="-279" y2="0"/>
+      <line x1="279" y1="0" x2="295" y2="0"/>
+      <line x1="0" y1="-295" x2="0" y2="-279"/>
+      <line x1="-208" y1="-208" x2="-197" y2="-197"/>
+      <line x1="-147" y1="-255" x2="-139" y2="-241"/>
+      <line x1="147" y1="-255" x2="139" y2="-241"/>
+      <line x1="208" y1="-208" x2="197" y2="-197"/>
+      <line x1="-255" y1="-147" x2="-241" y2="-139"/>
+      <line x1="255" y1="-147" x2="241" y2="-139"/>
+    </g>
+
+    <!-- Angle label -->
+    <text x="190" y="-176" fill="#D4A259" font-family="ui-monospace, monospace" font-size="14" letter-spacing="1.5">θ = 37.5°</text>
+    <text x="-335" y="22" fill="#A39E93" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">0°</text>
+    <text x="330" y="22" fill="#A39E93" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">180°</text>
+    <text x="-10" y="-308" fill="#A39E93" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">90°</text>
+
+    <!-- Base pedestal -->
+    <rect x="-86" y="0" width="172" height="14" fill="#1F1E1B" stroke="#F2EFE9" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="-54" y="-16" width="108" height="16" fill="#1B1A17" stroke="#F2EFE9" stroke-opacity="0.28" stroke-width="1"/>
+    <!-- Vertical azimuth mast -->
+    <rect x="-12" y="-128" width="24" height="112" fill="#1B1A17" stroke="#F2EFE9" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="-12" y1="-70" x2="12" y2="-70" stroke="#D4A259" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="0" cy="-130" r="14" fill="#141412" stroke="#D4A259" stroke-width="1.8"/>
+    <circle cx="0" cy="-130" r="4.5" fill="#D4A259"/>
+
+    <!-- Tilted solar array -->
+    <g transform="translate(0, -130) rotate(-32)">
+      <!-- Support yoke -->
+      <rect x="-16" y="-18" width="32" height="10" fill="#2A2721" stroke="#D4A259" stroke-opacity="0.6" stroke-width="1"/>
+      <!-- Panel frame -->
+      <rect x="-180" y="-36" width="360" height="18" rx="2" fill="url(#panelGrad)" stroke="#F2EFE9" stroke-opacity="0.7" stroke-width="1.4"/>
+      <rect x="-176" y="-32" width="352" height="6" fill="#D4A259" fill-opacity="0.2"/>
+      <!-- Panel divider lines -->
+      <g stroke="#F2EFE9" stroke-opacity="0.35" stroke-width="1">
+        <line x1="-120" y1="-36" x2="-120" y2="-18"/>
+        <line x1="-60" y1="-36" x2="-60" y2="-18"/>
+        <line x1="0" y1="-36" x2="0" y2="-18"/>
+        <line x1="60" y1="-36" x2="60" y2="-18"/>
+        <line x1="120" y1="-36" x2="120" y2="-18"/>
+      </g>
+      <!-- LDR sensor nodes on opposite corners -->
+      <circle cx="-170" cy="-46" r="5" fill="#141412" stroke="#D4A259" stroke-width="1.5"/>
+      <circle cx="170" cy="-46" r="5" fill="#141412" stroke="#D4A259" stroke-width="1.5"/>
+      <line x1="-170" y1="-36" x2="-170" y2="-41" stroke="#D4A259" stroke-width="1.2"/>
+      <line x1="170" y1="-36" x2="170" y2="-41" stroke="#D4A259" stroke-width="1.2"/>
+    </g>
+
+    <!-- Sun orb & parallel incidence rays -->
+    <g>
+      <circle cx="235" cy="-290" r="24" fill="#D4A259" fill-opacity="0.14" stroke="#D4A259" stroke-opacity="0.8" stroke-width="1.5"/>
+      <circle cx="235" cy="-290" r="7" fill="#D4A259"/>
+      <line x1="212" y1="-266" x2="48" y2="-142" stroke="url(#rayGrad)" stroke-width="1.3" stroke-dasharray="5 5"/>
+      <line x1="252" y1="-256" x2="105" y2="-106" stroke="url(#rayGrad)" stroke-width="1.3" stroke-dasharray="5 5"/>
+      <line x1="190" y1="-282" x2="-6" y2="-176" stroke="url(#rayGrad)" stroke-width="1.3" stroke-dasharray="5 5"/>
+    </g>
+  </g>
+
+  <!-- Corner technical annotations -->
+  <g fill="#A39E93" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2">
+    <text x="78" y="88">FIG. 01 — DUAL-AXIS TRACKING GEOMETRY</text>
+    <text x="78" y="644" fill="#F2EFE9" fill-opacity="0.72">OUTPUT GAIN: +28% AVG</text>
+    <text x="980" y="88">ARDUINO · 2× LDR</text>
+    <text x="1030" y="644">CAIRO · 30.0° N</text>
+  </g>
+
+  <!-- Subtle right-side readout panel -->
+  <g transform="translate(960, 260)" font-family="ui-monospace, monospace">
+    <line x1="0" y1="0" x2="210" y2="0" stroke="#F2EFE9" stroke-opacity="0.16"/>
+    <text x="0" y="28" fill="#A39E93" font-size="11" letter-spacing="2">AZIMUTH AXIS</text>
+    <text x="0" y="54" fill="#F2EFE9" font-size="22">142.0°</text>
+    <line x1="0" y1="78" x2="210" y2="78" stroke="#F2EFE9" stroke-opacity="0.12"/>
+    <text x="0" y="106" fill="#A39E93" font-size="11" letter-spacing="2">ELEVATION TILT</text>
+    <text x="0" y="132" fill="#D4A259" font-size="22">37.5°</text>
+    <line x1="0" y1="156" x2="210" y2="156" stroke="#F2EFE9" stroke-opacity="0.12"/>
+    <text x="0" y="184" fill="#A39E93" font-size="11" letter-spacing="2">DELTA vs FIXED</text>
+    <text x="0" y="210" fill="#F2EFE9" font-size="22">+28.4%</text>
+  </g>
+</svg>
