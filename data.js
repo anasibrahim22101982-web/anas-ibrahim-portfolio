@@ -1,9 +1,9 @@
 /**
  * ============================================================================
- * ملف بيانات البورتفوليو | Portfolio Data Configuration
+ * ملف بيانات البورتفوليو | Portfolio Data Configuration (التصميم التاني)
  * ============================================================================
- * عدّل بياناتك هنا فقط (الاسم، المدرسة، المشاريع، الإنجازات، وسائل التواصل)،
- * وسيتم تحديث الموقع بالكامل باللغتين العربية والإنجليزية تلقائيًا.
+ * عدّل بياناتك هنا فقط (الاسم، المدرسة، اللغات، مجالات الدراسة، المشاريع،
+ * الإنجازات، وسائل التواصل)، وسيتم تحديث الموقع بالكامل بالعربية والإنجليزية.
  *
  * Edit only this file to personalize your entire bilingual portfolio.
  * Replace image files inside ./assets/ or update their paths below.
@@ -17,28 +17,67 @@ window.PORTFOLIO_DATA = {
   profile: {
     initials: { ar: "أ.إ", en: "AI" },
     portrait: "./assets/anas_portrait.jpg",
-    email: "anas.ibrahim@example.com",
-    phone: "+20 100 000 0000",
+    email: "anasibrahim22101982@gmail.com",
     location: { ar: "الجيزة، مصر", en: "Giza, Egypt" },
     classYear: "2029",
+    // روابط التواصل الاجتماعي (تظهر مع أيقونة كل تطبيق)
     socials: [
-      { id: "github", label: "GitHub", url: "https://github.com/" },
-      { id: "linkedin", label: "LinkedIn", url: "https://linkedin.com/" },
-      { id: "behance", label: "Behance", url: "https://behance.net/" },
-      { id: "instagram", label: "Instagram", url: "https://instagram.com/" },
+      {
+        id: "facebook",
+        label: "Facebook",
+        handle: "Anas Ibrahim",
+        url: "https://www.facebook.com/share/1JJWv8f7HW/",
+      },
+      {
+        id: "instagram",
+        label: "Instagram",
+        handle: "@anas_7_ibrahim",
+        url: "https://www.instagram.com/anas_7_ibrahim?cnvx=bTYybWh3azUxNXUw",
+      },
+      {
+        id: "x",
+        label: "Twitter / X",
+        handle: "@anasibrahi44335",
+        url: "https://x.com/anasibrahi44335",
+      },
+      {
+        id: "tiktok",
+        label: "TikTok",
+        handle: "@anas_7_ibrahim",
+        url: "https://www.tiktok.com/@anas_7_ibrahim",
+      },
+      {
+        id: "snapchat",
+        label: "Snapchat",
+        handle: "anas-r77",
+        url: "https://www.snapchat.com/add/anas-r77?share_id=97xPcC35Ro0&locale=en-US",
+      },
+      {
+        id: "threads",
+        label: "Threads",
+        handle: "@anas_7_ibrahim",
+        url: "https://www.threads.com/@anas_7_ibrahim",
+      },
+      {
+        id: "linkedin",
+        label: "LinkedIn",
+        handle: "Anas Ibrahim",
+        url: "https://www.linkedin.com/in/anas-ibrahim-905120416?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      },
     ],
   },
 
   // نصوص الواجهة الكاملة باللغة العربية (RTL)
   ar: {
     meta: {
-      title: "أنس إبراهيم — بورتفوليو طالب ثانوي",
+      title: "أنس إبراهيم — التصميم التاني | بورتفوليو طالب ثانوي ومهتم بالبرمجة",
       description:
-        "الملف الشخصي والأكاديمي لأنس إبراهيم (Anas Ibrahim)، طالب بالصف الأول الثانوي بمدرسة EGLS في الجيزة.",
+        "الملف الشخصي والأكاديمي لأنس إبراهيم (Anas Ibrahim)، طالب بالصف الأول الثانوي بمدرسة EGLS في الجيزة — مهتم ويدرس تطوير الويب والهكر الأخلاقي والذكاء الاصطناعي.",
     },
     nav: {
       brand: "أنس إبراهيم",
       about: "عنّي",
+      languages: "اللغات",
       projects: "المشاريع",
       achievements: "الإنجازات",
       activities: "الأنشطة",
@@ -51,9 +90,9 @@ window.PORTFOLIO_DATA = {
     hero: {
       kicker: "الصف الأول الثانوي · مدرسة EGLS · الجيزة",
       headlineLine1: "أنس إبراهيم،",
-      headlineLine2: "شغف بالتعلّم وبناء الأفكار.",
+      headlineLine2: "بين الدراسة وشغف البرمجة.",
       summary:
-        "طالب بالصف الأول الثانوي في مدرسة EGLS من الجيزة. أبدأ رحلتي في المرحلة الثانوية بفضول تجاه العلوم والتكنولوجيا والبرمجة والكتابة، وأوثّق هنا مشاريعي وتجاربي خطوة بخطوة.",
+        "طالب بالصف الأول الثانوي في مدرسة EGLS من الجيزة. بجانب دراستي المدرسية، أدرس وأستكشف عالم البرمجة في ثلاثة مسارات رئيسية: تطوير الويب، الهكر الأخلاقي، والذكاء الاصطناعي — وأوثّق هنا تعلّمي ومشاريعي خطوة بخطوة.",
       primaryCta: "استعرض المشاريع",
       secondaryCta: "تواصل معي",
       printCta: "طباعة / حفظ PDF",
@@ -61,30 +100,90 @@ window.PORTFOLIO_DATA = {
       scrollHint: "اكتشف المزيد",
     },
     stats: [
-      { value: "04", label: "مشاريع موثّقة" },
-      { value: "03", label: "جوائز ومشاركات" },
+      { value: "03", label: "لغات (عربي · إنجليزي · ألماني)" },
+      { value: "03", label: "مسارات برمجة قيد الدراسة" },
       { value: "10", label: "الصف الدراسي (أولى ثانوي)" },
       { value: "2029", label: "سنة التخرّج المتوقعة" },
     ],
     about: {
       index: "01",
       title: "نبذة عنّي",
-      lead: "أؤمن أن بداية المرحلة الثانوية هي أفضل وقت للتجربة، واكتشاف الاهتمامات الحقيقية، وبناء مهارات تدوم لسنوات.",
+      lead: "أجمع بين التفوّق في دراستي المدرسية وبناء أساس قوي في البرمجة والأمن السيبراني والذكاء الاصطناعي.",
       paragraphs: [
-        "أنا أنس إبراهيم من الجيزة، أدرس حاليًا في الصف الأول الثانوي بمدرسة EGLS. أستمتع بتجربة الأشياء العملية وفهم كيف تعمل التقنية والعلوم من حولنا، وأحوّل ما أتعلّمه إلى مشاريع صغيرة وملموسة أضيفها لهذا البورتفوليو.",
-        "هذا الموقع يمثّل مساحتي الخاصة لتوثيق تقدّمي الدراسي، التجارب العلمية، الأدوات الرقمية التي أبنيها، والأنشطة المدرسية التي أشارك فيها طوال سنوات الثانوي.",
+        "أنا أنس إبراهيم من الجيزة، أدرس حاليًا في الصف الأول الثانوي بمدرسة EGLS. أستمتع بالتعلّم العملي وفهم كيف تعمل التقنية من الداخل، وأحوّل ما أتعلّمه إلى مشاريع وتجارب رقمية أوثّقها في هذا البورتفوليو.",
+        "بجانب دراستي المدرسية، أخصّص وقتًا لتعلّم البرمجة بشكل مستمر: تطوير مواقع الويب، فهم أساسيات الهكر الأخلاقي وحماية الأنظمة، واستكشاف تطبيقات الذكاء الاصطناعي وكيفية توظيفها لبناء حلول مفيدة.",
+      ],
+      focusTitle: "مجالات البرمجة التي أدرسها وأهتم بها",
+      focusAreas: [
+        {
+          id: "web",
+          accent: "cyan",
+          title: "تطوير الويب",
+          tag: "Web Development",
+          description:
+            "بناء صفحات ومواقع متجاوبة باستخدام HTML وCSS وJavaScript مع الاهتمام بالتصميم الواضح وتجربة المستخدم.",
+        },
+        {
+          id: "security",
+          accent: "emerald",
+          title: "الهكر الأخلاقي",
+          tag: "Ethical Hacking",
+          description:
+            "تعلّم أساسيات الأمن السيبراني، فهم الثغرات الشائعة، وكيفية حماية الأنظمة والتطبيقات بطرق مسؤولة وأخلاقية.",
+        },
+        {
+          id: "ai",
+          accent: "blue",
+          title: "الذكاء الاصطناعي",
+          tag: "Artificial Intelligence",
+          description:
+            "استكشاف مفاهيم الذكاء الاصطناعي وتعلّم الآلة وتجربة الأدوات الذكية لتطوير أفكار ومشاريع مستقبلية.",
+        },
       ],
       factsTitle: "ملف أكاديمي سريع",
       facts: [
         { key: "الاسم", value: "أنس إبراهيم (Anas Ibrahim)" },
         { key: "المدرسة", value: "مدرسة EGLS" },
         { key: "المرحلة", value: "الصف الأول الثانوي (دفعة 2029)" },
+        { key: "مجالات الدراسة والاهتمام", value: "تطوير الويب · الهكر الأخلاقي · الذكاء الاصطناعي" },
         { key: "المدينة", value: "الجيزة، مصر" },
-        { key: "اللغات", value: "العربية، الإنجليزية" },
+        { key: "اللغات", value: "العربية، الإنجليزية، الألمانية" },
+        { key: "البريد الإلكتروني", value: "anasibrahim22101982@gmail.com" },
+      ],
+    },
+    languages: {
+      index: "02",
+      title: "اللغات",
+      subtitle: "اللغات التي أتحدثها وأدرسها في مساري الدراسي والتقني.",
+      items: [
+        {
+          code: "AR",
+          name: "العربية",
+          nativeName: "اللغة العربية",
+          accent: "cyan",
+          note: "اللغة الأم",
+          detail: "القراءة والكتابة والتواصل اليومي والأكاديمي بطلاقة تامة.",
+        },
+        {
+          code: "EN",
+          name: "الإنجليزية",
+          nativeName: "English",
+          accent: "blue",
+          note: "اللغة الثانية",
+          detail: "أساسية في دراستي بمدرسة EGLS وفي تعلّم البرمجة ومصادر التكنولوجيا.",
+        },
+        {
+          code: "DE",
+          name: "الألمانية",
+          nativeName: "Deutsch",
+          accent: "emerald",
+          note: "لغة إضافية",
+          detail: "دراسة وتطوير مستمر لتوسيع مهارات التواصل والمعرفة.",
+        },
       ],
     },
     projects: {
-      index: "02",
+      index: "03",
       title: "الأعمال والمشاريع",
       subtitle: "مشاريع تجريبية مقترحة توضّح شكل العرض — يمكنك استبدالها بمشاريعك الحقيقية من ملف data.js.",
       allFilter: "الكل",
@@ -124,7 +223,7 @@ window.PORTFOLIO_DATA = {
           ],
           links: [
             { label: "ملخص البحث", url: "#contact" },
-            { label: "الشيفرة المصدرية", url: "https://github.com/" },
+            { label: "تواصل للاستفسار", url: "#contact" },
           ],
         },
         {
@@ -148,7 +247,6 @@ window.PORTFOLIO_DATA = {
           ],
           links: [
             { label: "معاينة المشروع", url: "#contact" },
-            { label: "مستودع GitHub", url: "https://github.com/" },
           ],
         },
         {
@@ -200,7 +298,7 @@ window.PORTFOLIO_DATA = {
       ],
     },
     achievements: {
-      index: "03",
+      index: "04",
       title: "الإنجازات والتكريمات",
       subtitle: "مساحة لتوثيق شهاداتك ومسابقاتك — النماذج التالية قابلة للتعديل من ملف data.js.",
       items: [
@@ -218,63 +316,63 @@ window.PORTFOLIO_DATA = {
         },
         {
           year: "2025",
-          title: "مشاركة في ورشة البرمجة وتطوير الويب",
-          org: "تعلّم ذاتي ومشاريع مصغّرة",
-          detail: "بناء صفحات ويب تفاعلية باستخدام HTML وCSS وJavaScript.",
+          title: "مسار تعلّم البرمجة والأمن السيبراني والذكاء الاصطناعي",
+          org: "تعلّم ذاتي بجانب الدراسة المدرسية",
+          detail: "التأسيس في تطوير الويب (HTML, CSS, JavaScript)، مبادئ الهكر الأخلاقي، ومفاهيم الذكاء الاصطناعي.",
         },
       ],
     },
     activities: {
-      index: "04",
+      index: "05",
       title: "الأنشطة والاهتمامات",
-      subtitle: "الأنشطة والمسؤوليات التي أشارك فيها داخل المدرسة وخارجها.",
+      subtitle: "مسارات التعلّم والأنشطة التي أعمل عليها داخل المدرسة وخارجها.",
       items: [
         {
-          period: "2026 — الآن",
-          role: "عضو نشط",
-          place: "مدرسة EGLS — أنشطة طلابية",
-          summary: "المشاركة في الأنشطة العلمية والثقافية والعمل الجماعي مع زملاء الصف.",
+          period: "2025 — الآن",
+          role: "تعلّم ذاتي وتطبيق عملي",
+          place: "تطوير الويب والبرمجة",
+          summary: "تعلّم وبناء مواقع وصفحات ويب تفاعلية حديثة مع الاهتمام بالتصميم البسيط والمنظّم.",
         },
         {
           period: "2025 — الآن",
-          role: "تعلّم ذاتي",
-          place: "البرمجة وتصميم الويب",
-          summary: "تطوير مشاريع شخصية بسيطة لفهم أساسيات تطوير الواجهات وتنظيم المحتوى.",
+          role: "استكشاف وأبحاث",
+          place: "الهكر الأخلاقي والأمن السيبراني",
+          summary: "دراسة أساسيات حماية الشبكات والأنظمة وفهم التفكير الأمني بشكل أخلاقي ومسؤول.",
         },
         {
           period: "2025 — الآن",
-          role: "اهتمام بالمشاريع العملية",
-          place: "العلوم والتقنية",
-          summary: "تجربة أفكار جديدة في الفيزياء والإلكترونيات والكتابة المنظمة.",
+          role: "اهتمام ودراسة مستمرة",
+          place: "الذكاء الاصطناعي",
+          summary: "متابعة تطورات الذكاء الاصطناعي وتجربة أدواته لفهم كيف يمكن توظيفها في مشاريع عملية.",
         },
       ],
     },
     skills: {
-      index: "05",
+      index: "06",
       title: "المهارات والأدوات",
       groups: [
         {
-          heading: "الدراسة والعلوم",
-          items: ["البحث المنظم", "الفيزياء والرياضيات", "التجارب العملية", "التوثيق العلمي"],
+          heading: "تطوير الويب والبرمجة",
+          items: ["HTML5 / CSS3", "JavaScript", "Git & GitHub", "أساسيات التفكير البرمجي"],
         },
         {
-          heading: "التقنية والتطوير",
-          items: ["HTML5 / CSS3", "JavaScript", "أساسيات Git & GitHub", "تنظيم المشاريع الرقمية"],
+          heading: "الأمن السيبراني والذكاء الاصطناعي",
+          items: ["مبادئ الهكر الأخلاقي", "الوعي بأمن الشبكات والويب", "مفاهيم الذكاء الاصطناعي", "البحث وحل المشكلات"],
         },
         {
-          heading: "التواصل واللغات",
-          items: ["العربية (لغة أم)", "الإنجليزية (مدرسة EGLS)", "العمل الجماعي", "العرض والتقديم"],
+          heading: "الدراسة واللغات",
+          items: ["العربية (لغة أم)", "الإنجليزية (مدرسة EGLS)", "الألمانية", "إدارة الوقت والتعلّم الذاتي"],
         },
       ],
     },
     contact: {
-      index: "06",
+      index: "07",
       title: "لنتواصل.",
-      lead: "أرحب بالتعاون في مشاريع طلابية، مسابقات علمية، أو تبادل الأفكار والتعلّم.",
+      lead: "أرحب بالتواصل والتعاون في مشاريع البرمجة والويب والأفكار الطلابية أو تبادل المعرفة.",
       emailLabel: "البريد الإلكتروني",
       copyBtn: "نسخ",
       copiedBtn: "تم النسخ",
-      socialsLabel: "روابط خارجية",
+      socialsLabel: "حساباتي على منصات التواصل",
       form: {
         nameLabel: "الاسم",
         namePlaceholder: "اكتب اسمك الكامل",
@@ -288,7 +386,7 @@ window.PORTFOLIO_DATA = {
       },
     },
     footer: {
-      note: "المشاريع وبيانات التواصل التجريبية قابلة للتعديل من ملف data.js",
+      note: "التصميم التاني · قابل للتخصيص بسهولة من ملف data.js",
       rights: "جميع الحقوق محفوظة",
       backToTop: "العودة للأعلى",
     },
@@ -297,13 +395,14 @@ window.PORTFOLIO_DATA = {
   // Full English UI Copy (LTR)
   en: {
     meta: {
-      title: "Anas Ibrahim — Student Portfolio",
+      title: "Anas Ibrahim — Design 2 | Student Portfolio & Tech Learner",
       description:
-        "Personal and academic portfolio of Anas Ibrahim, a Grade 10 student at EGLS in Giza, Egypt.",
+        "Personal and academic portfolio of Anas Ibrahim, a Grade 10 student at EGLS in Giza, Egypt — studying web development, ethical hacking, and artificial intelligence.",
     },
     nav: {
       brand: "Anas Ibrahim",
       about: "About",
+      languages: "Languages",
       projects: "Projects",
       achievements: "Honors",
       activities: "Activities",
@@ -316,9 +415,9 @@ window.PORTFOLIO_DATA = {
     hero: {
       kicker: "Grade 10 · EGLS · Giza",
       headlineLine1: "Anas Ibrahim,",
-      headlineLine2: "driven by curiosity & craft.",
+      headlineLine2: "driven by school & code.",
       summary:
-        "I'm a first-year secondary school student at EGLS based in Giza, Egypt. I'm starting my high school journey exploring science, technology, coding, and writing — documenting what I learn and build along the way.",
+        "I'm a Grade 10 student at EGLS in Giza, Egypt. Alongside my school studies, I'm actively studying and exploring programming across three core tracks: Web Development, Ethical Hacking, and Artificial Intelligence.",
       primaryCta: "Explore Projects",
       secondaryCta: "Get in Touch",
       printCta: "Print / Save PDF",
@@ -326,30 +425,90 @@ window.PORTFOLIO_DATA = {
       scrollHint: "Scroll to explore",
     },
     stats: [
-      { value: "04", label: "Documented Projects" },
-      { value: "03", label: "Honors & Milestones" },
+      { value: "03", label: "Languages (AR · EN · DE)" },
+      { value: "03", label: "Tech Tracks in Progress" },
       { value: "10", label: "Current Grade" },
       { value: "2029", label: "Expected Graduation" },
     ],
     about: {
       index: "01",
       title: "About Me",
-      lead: "I believe the first year of high school is the best time to experiment, discover real interests, and build habits that last.",
+      lead: "Balancing high school academics with a focused curiosity for programming, cybersecurity, and artificial intelligence.",
       paragraphs: [
-        "I'm Anas Ibrahim from Giza, currently studying in Grade 10 at EGLS. I enjoy hands-on learning, figuring out how technology and science work around us, and turning what I learn into small, tangible projects.",
-        "This portfolio is my living space to document my academic growth, science experiments, web projects, and school activities throughout high school.",
+        "I'm Anas Ibrahim from Giza, currently studying in Grade 10 at EGLS. I enjoy hands-on learning, understanding how technology works beneath the surface, and turning ideas into tangible digital projects.",
+        "Alongside my school coursework, I dedicate time to studying programming — specifically web development, ethical hacking fundamentals, and artificial intelligence — documenting my growth right here.",
+      ],
+      focusTitle: "Programming Fields I Study & Explore",
+      focusAreas: [
+        {
+          id: "web",
+          accent: "cyan",
+          title: "Web Development",
+          tag: "Frontend & Web",
+          description:
+            "Building clean, responsive websites with HTML, CSS, and JavaScript with a focus on usability and structure.",
+        },
+        {
+          id: "security",
+          accent: "emerald",
+          title: "Ethical Hacking",
+          tag: "Cybersecurity",
+          description:
+            "Studying cybersecurity fundamentals, common vulnerabilities, and how to defend systems responsibly.",
+        },
+        {
+          id: "ai",
+          accent: "blue",
+          title: "Artificial Intelligence",
+          tag: "AI & Future Tech",
+          description:
+            "Exploring core AI concepts and modern intelligent tools to build useful, forward-looking projects.",
+        },
       ],
       factsTitle: "Academic Snapshot",
       facts: [
         { key: "Name", value: "Anas Ibrahim (أنس إبراهيم)" },
         { key: "School", value: "EGLS" },
         { key: "Grade", value: "Grade 10 — First Year Secondary (Class of 2029)" },
+        { key: "Tech Focus", value: "Web Development · Ethical Hacking · AI" },
         { key: "Location", value: "Giza, Egypt" },
-        { key: "Languages", value: "Arabic, English" },
+        { key: "Languages", value: "Arabic, English, German" },
+        { key: "Email", value: "anasibrahim22101982@gmail.com" },
+      ],
+    },
+    languages: {
+      index: "02",
+      title: "Languages",
+      subtitle: "The languages I speak and study across academics and technology.",
+      items: [
+        {
+          code: "AR",
+          name: "Arabic",
+          nativeName: "العربية",
+          accent: "cyan",
+          note: "Native Language",
+          detail: "Fluent in speaking, reading, and academic writing.",
+        },
+        {
+          code: "EN",
+          name: "English",
+          nativeName: "English",
+          accent: "blue",
+          note: "Second Language",
+          detail: "Essential to my studies at EGLS, programming docs, and global tech resources.",
+        },
+        {
+          code: "DE",
+          name: "German",
+          nativeName: "Deutsch",
+          accent: "emerald",
+          note: "Additional Language",
+          detail: "Actively studying to broaden communication and academic opportunities.",
+        },
       ],
     },
     projects: {
-      index: "02",
+      index: "03",
       title: "Selected Work",
       subtitle: "Sample project entries showing the layout — swap them anytime with your own inside data.js.",
       allFilter: "All",
@@ -389,7 +548,6 @@ window.PORTFOLIO_DATA = {
           ],
           links: [
             { label: "Request Summary", url: "#contact" },
-            { label: "Source Code", url: "https://github.com/" },
           ],
         },
         {
@@ -413,7 +571,6 @@ window.PORTFOLIO_DATA = {
           ],
           links: [
             { label: "Live Demo Inquiry", url: "#contact" },
-            { label: "GitHub Repository", url: "https://github.com/" },
           ],
         },
         {
@@ -428,7 +585,7 @@ window.PORTFOLIO_DATA = {
           description:
             "I launched Ofoq to give peers a thoughtful space to share curiosity beyond exams. I coordinated our editorial workflow, edited Arabic and English submissions, and oversaw the clean layout across early issues.",
           image: "./assets/project_journalism.jpg",
-          imageAlt: "Printed academic magazine pages beside brass glasses on dark linen",
+          imageAlt: "Printed academic magazine pages beside glasses on dark linen",
           tools: ["Editorial Writing", "Science Communication", "Print Layout", "Leadership"],
           highlights: [
             "Organized student submissions into digital and print-ready issues.",
@@ -449,9 +606,9 @@ window.PORTFOLIO_DATA = {
           excerpt:
             "An educational rover equipped with optical and distance sensors to navigate obstacles safely through narrow test courses.",
           description:
-            "Working inside a student team for a robotics challenge, I assembled the anodized chassis, managed clean copper wiring, and refined the obstacle-avoidance routine. The process sharpened my documentation and problem-solving habits.",
+            "Working inside a student team for a robotics challenge, I assembled the anodized chassis, managed clean wiring, and refined the obstacle-avoidance routine. The process sharpened my documentation and problem-solving habits.",
           image: "./assets/project_robotics.jpg",
-          imageAlt: "Miniature matte black autonomous rover chassis with brass standoffs",
+          imageAlt: "Miniature matte black autonomous rover chassis",
           tools: ["Robotics", "Ultrasonic & IR", "Microcontrollers", "Teamwork"],
           highlights: [
             "Completed obstacle test runs reliably using distance sensors.",
@@ -465,7 +622,7 @@ window.PORTFOLIO_DATA = {
       ],
     },
     achievements: {
-      index: "03",
+      index: "04",
       title: "Honors & Recognition",
       subtitle: "A place for your certificates and competitions — editable inside data.js.",
       items: [
@@ -483,63 +640,63 @@ window.PORTFOLIO_DATA = {
         },
         {
           year: "2025",
-          title: "Web Development Self-Study Milestone",
-          org: "Independent Projects",
-          detail: "Built responsive web pages using HTML, CSS, and JavaScript.",
+          title: "Web, Cybersecurity & AI Self-Study Track",
+          org: "Independent Learning Alongside School",
+          detail: "Building foundations in HTML/CSS/JS web development, ethical hacking principles, and AI concepts.",
         },
       ],
     },
     activities: {
-      index: "04",
-      title: "Activities & Interests",
-      subtitle: "Initiatives and learning habits inside and outside school.",
+      index: "05",
+      title: "Activities & Focus",
+      subtitle: "Ongoing learning tracks and initiatives inside and outside school.",
       items: [
         {
-          period: "2026 — Present",
-          role: "Active Student",
-          place: "EGLS — Student Activities",
-          summary: "Participating in science, culture, and collaborative classroom projects.",
+          period: "2025 — Present",
+          role: "Self-Learner & Builder",
+          place: "Web Development",
+          summary: "Building responsive pages and web interfaces with clean structure and modern styling.",
         },
         {
           period: "2025 — Present",
-          role: "Self-Learner",
-          place: "Coding & Web Design",
-          summary: "Exploring front-end fundamentals by building small personal web tools.",
+          role: "Explorer & Researcher",
+          place: "Ethical Hacking & Security",
+          summary: "Learning security fundamentals and defensive thinking ethically and responsibly.",
         },
         {
           period: "2025 — Present",
-          role: "Hands-On Builder",
-          place: "Science & Technology",
-          summary: "Experimenting with physics concepts, simple circuits, and structured writing.",
+          role: "Continuous Study",
+          place: "Artificial Intelligence",
+          summary: "Following AI advances and experimenting with tools to support practical student projects.",
         },
       ],
     },
     skills: {
-      index: "05",
+      index: "06",
       title: "Skills & Tools",
       groups: [
         {
-          heading: "Academics & Science",
-          items: ["Structured Research", "Math & Physics", "Lab Experiments", "Documentation"],
+          heading: "Web & Programming",
+          items: ["HTML5 / CSS3", "JavaScript", "Git & GitHub", "Problem Solving"],
         },
         {
-          heading: "Code & Digital Craft",
-          items: ["HTML5 / CSS3", "JavaScript", "Git & GitHub Basics", "Digital Organization"],
+          heading: "Security & AI",
+          items: ["Ethical Hacking Basics", "Web & Network Awareness", "AI Concepts & Tools", "Technical Research"],
         },
         {
-          heading: "Communication & Languages",
-          items: ["Arabic (Native)", "English (EGLS)", "Teamwork", "Presentations"],
+          heading: "Academics & Languages",
+          items: ["Arabic (Native)", "English (EGLS)", "German", "Self-Directed Learning"],
         },
       ],
     },
     contact: {
-      index: "06",
+      index: "07",
       title: "Let's connect.",
-      lead: "Open to student collaborations, science competitions, and learning opportunities.",
+      lead: "Open to collaborations on programming, web projects, student initiatives, and learning opportunities.",
       emailLabel: "Email Address",
       copyBtn: "Copy",
       copiedBtn: "Copied",
-      socialsLabel: "Elsewhere",
+      socialsLabel: "Social Profiles",
       form: {
         nameLabel: "Name",
         namePlaceholder: "Your full name",
@@ -553,7 +710,7 @@ window.PORTFOLIO_DATA = {
       },
     },
     footer: {
-      note: "Sample projects & contact email — customize easily inside data.js",
+      note: "Design 2 (التصميم التاني) · Easily editable inside data.js",
       rights: "All rights reserved",
       backToTop: "Back to top",
     },

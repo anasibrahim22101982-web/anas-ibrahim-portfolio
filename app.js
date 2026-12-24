@@ -1,6 +1,7 @@
 /**
- * Dark Editorial Student Portfolio — Client-Side Interactivity
- * Renders all content from window.PORTFOLIO_DATA with live AR (RTL) / EN (LTR) switching.
+ * Gradient-Black Student Portfolio — Client-Side Interactivity (التصميم التاني)
+ * Renders all content from window.PORTFOLIO_DATA with live AR (RTL) / EN (LTR) switching,
+ * languages section, programming focus tracks, and inline app icons for social links.
  */
 
 (function () {
@@ -16,6 +17,24 @@
   let currentLang = getInitialLanguage();
   let activeCategory = "all";
   let lastFocusedElement = null;
+
+  // Crisp inline SVG icons for every social platform (no external CDN dependency)
+  const SOCIAL_ICONS = {
+    facebook: `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.4h2.8l.42-3.27h-3.22V8.24c0-.95.26-1.59 1.62-1.59h1.73V3.73A23.1 23.1 0 0 0 14.33 3.6c-2.49 0-4.2 1.52-4.2 4.31v2.42H7.3v3.27h2.83V22h3.37Z"/></svg>`,
+    instagram: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>`,
+    x: `<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>`,
+    tiktok: `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 0 1-2.59-2.59 2.59 2.59 0 0 1 3.37-2.47V9.68a5.68 5.68 0 0 0-.78-.05A5.68 5.68 0 0 0 4.18 15.3 5.68 5.68 0 0 0 9.86 21a5.68 5.68 0 0 0 5.68-5.68V9.01a7.36 7.36 0 0 0 4.28 1.37V7.3a4.28 4.28 0 0 1-3.22-1.48Z"/></svg>`,
+    snapchat: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c-3.1 0-4.95 2.02-4.95 5.18 0 .77.08 1.67.14 2.2-.36.13-.9.26-1.36.07-.32-.14-.64-.14-.88.06-.28.23-.3.64-.04.93.26.29.85.56 1.56.79-.26.9-1.26 2.52-2.97 3.06-.28.09-.44.36-.39.65.06.32.35.57.76.68.42.12 1.07.23 1.4.37.17.07.24.33.31.65.09.42.36.68.96.62.6-.06 1.41-.22 2.27.27.86.49 1.72 1.16 3.19 1.16s2.33-.67 3.19-1.16c.86-.49 1.67-.33 2.27-.27.6.06.87-.2.96-.62.07-.32.14-.58.31-.65.33-.14.98-.25 1.4-.37.41-.11.7-.36.76-.68.05-.29-.11-.56-.39-.65-1.71-.54-2.71-2.16-2.97-3.06.71-.23 1.3-.5 1.56-.79.26-.29.24-.7-.04-.93-.24-.2-.56-.2-.88-.06-.46.19-1 .06-1.36-.07.06-.53.14-1.43.14-2.2 0-3.16-1.85-5.18-4.95-5.18Z"/></svg>`,
+    threads: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.9 10.6c-.2-.1-.4-.2-.6-.3-.25-3.4-2.1-5.35-5.35-5.38h-.04c-1.92 0-3.52.8-4.5 2.26l1.82 1.24c.74-1.12 1.9-1.36 2.68-1.36h.03c1.05.01 1.84.31 2.35.9.37.43.62 1.02.74 1.77-.95-.16-1.98-.21-3.08-.15-3.1.18-5.1 1.99-4.97 4.5.07 1.28.7 2.38 1.79 3.1.92.61 2.1.91 3.33.84 1.62-.09 2.9-.7 3.79-1.83.68-.86 1.11-1.98 1.3-3.39.78.47 1.36 1.09 1.68 1.83.54 1.28.57 3.39-1.12 5.08-1.49 1.48-3.27 2.13-5.97 2.15-3-.02-5.27-.98-6.75-2.85C3.02 16.58 2.3 14.37 2.27 11.7c.03-2.67.75-4.88 2.14-6.58C5.89 3.25 8.16 2.29 11.16 2.27c3.02.02 5.33.99 6.86 2.88.75.93 1.32 2.1 1.7 3.45l2.14-.57c-.45-1.66-1.16-3.1-2.12-4.29C17.8 1.35 14.92.12 11.17.1h-.02C7.42.12 4.56 1.35 2.66 3.73.96 5.87.08 8.76.05 11.69v.02c.03 2.93.91 5.82 2.61 7.96 1.9 2.38 4.76 3.61 8.49 3.63h.02c3.28-.02 5.58-.88 7.46-2.76 2.48-2.48 2.41-5.58 1.59-7.5-.59-1.37-1.7-2.48-3.32-3.44Zm-5.15 5.65c-1.36.08-2.78-.54-2.85-1.84-.05-.97.69-2.05 2.91-2.18.25-.01.5-.02.75-.02.81 0 1.57.08 2.26.23-.26 3.2-1.77 3.74-3.07 3.81Z"/></svg>`,
+    linkedin: `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5h3.38V8.5ZM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94Zm15.19 9.57c0-3.47-1.85-5.08-4.32-5.08a3.73 3.73 0 0 0-3.38 1.86V8.5H9.36c.05.94 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.9a1.85 1.85 0 0 1 1.74-1.24c1.22 0 1.71.93 1.71 2.3V19.5h3.38v-6.43Z"/></svg>`,
+  };
+
+  // Minimal line icons for the 3 programming focus tracks
+  const FOCUS_ICONS = {
+    web: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>`,
+    security: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>`,
+    ai: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/><circle cx="12" cy="12" r="2"/></svg>`,
+  };
 
   // DOM References
   const el = (id) => document.getElementById(id);
@@ -38,6 +57,7 @@
     heroPrimaryCta: el("hero-primary-cta"),
     heroSecondaryCta: el("hero-secondary-cta"),
     printCvBtn: el("print-cv-btn"),
+    heroSocials: el("hero-socials"),
     heroPortraitImg: el("hero-portrait-img"),
     portraitCaptionText: el("portrait-caption-text"),
     portraitYear: el("portrait-year"),
@@ -48,6 +68,12 @@
     aboutParagraphs: el("about-paragraphs"),
     factsTitle: el("facts-title"),
     factsList: el("facts-list"),
+    focusTitle: el("focus-title"),
+    focusGrid: el("focus-grid"),
+    languagesIndex: el("languages-index"),
+    languagesTitle: el("languages-title"),
+    languagesSubtitle: el("languages-subtitle"),
+    languagesGrid: el("languages-grid"),
     projectsIndex: el("projects-index"),
     projectsTitle: el("projects-title"),
     projectsSubtitle: el("projects-subtitle"),
@@ -72,6 +98,7 @@
     copyEmailBtn: el("copy-email-btn"),
     contactSocialsLabel: el("contact-socials-label"),
     socialList: el("social-list"),
+    footerSocials: el("footer-socials"),
     contactForm: el("contact-form"),
     labelName: el("label-name"),
     labelEmail: el("label-email"),
@@ -124,6 +151,10 @@
     return div.innerHTML;
   }
 
+  function renderSocialIconMarkup(social) {
+    return SOCIAL_ICONS[social.id] || SOCIAL_ICONS.x;
+  }
+
   function renderAll() {
     const t = DATA[currentLang];
     const isArabic = currentLang === "ar";
@@ -161,6 +192,28 @@
     refs.portraitCaptionText.textContent = t.hero.portraitCaption;
     refs.portraitYear.textContent = DATA.profile.classYear;
 
+    // Hero quick social icon links
+    if (refs.heroSocials) {
+      refs.heroSocials.innerHTML = DATA.profile.socials
+        .map(
+          (social) => `
+            <li>
+              <a
+                href="${escapeHtml(social.url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn social-${escapeHtml(social.id)}"
+                title="${escapeHtml(social.label)}"
+                aria-label="${escapeHtml(social.label)}"
+              >
+                ${renderSocialIconMarkup(social)}
+              </a>
+            </li>
+          `
+        )
+        .join("");
+    }
+
     // Stats strip
     refs.statsStrip.innerHTML = t.stats
       .map(
@@ -182,15 +235,60 @@
       .join("");
     refs.factsTitle.textContent = t.about.factsTitle;
     refs.factsList.innerHTML = t.about.facts
-      .map(
-        (item) => `
+      .map((item) => {
+        const isEmail = String(item.value).includes("@");
+        const valHtml = isEmail
+          ? `<a href="mailto:${escapeHtml(item.value)}" class="fact-email mono">${escapeHtml(item.value)}</a>`
+          : escapeHtml(item.value);
+        return `
           <div class="fact-row">
             <dt>${escapeHtml(item.key)}</dt>
-            <dd>${escapeHtml(item.value)}</dd>
+            <dd>${valHtml}</dd>
           </div>
-        `
-      )
+        `;
+      })
       .join("");
+
+    // Programming focus areas
+    if (refs.focusTitle && refs.focusGrid && t.about.focusAreas) {
+      refs.focusTitle.textContent = t.about.focusTitle;
+      refs.focusGrid.innerHTML = t.about.focusAreas
+        .map(
+          (area) => `
+            <article class="focus-card accent-${escapeHtml(area.accent || "cyan")}">
+              <div class="focus-card-top">
+                <span class="focus-icon" aria-hidden="true">${FOCUS_ICONS[area.id] || FOCUS_ICONS.web}</span>
+                <span class="focus-tag mono">${escapeHtml(area.tag)}</span>
+              </div>
+              <h4 class="focus-card-title">${escapeHtml(area.title)}</h4>
+              <p class="focus-card-desc">${escapeHtml(area.description)}</p>
+            </article>
+          `
+        )
+        .join("");
+    }
+
+    // Languages section
+    if (refs.languagesGrid && t.languages) {
+      refs.languagesIndex.textContent = t.languages.index;
+      refs.languagesTitle.textContent = t.languages.title;
+      refs.languagesSubtitle.textContent = t.languages.subtitle;
+      refs.languagesGrid.innerHTML = t.languages.items
+        .map(
+          (lang) => `
+            <article class="language-card accent-${escapeHtml(lang.accent || "cyan")}">
+              <div class="language-card-head">
+                <span class="language-code mono">${escapeHtml(lang.code)}</span>
+                <span class="language-note">${escapeHtml(lang.note)}</span>
+              </div>
+              <h3 class="language-name">${escapeHtml(lang.name)}</h3>
+              <p class="language-native">${escapeHtml(lang.nativeName)}</p>
+              <p class="language-detail">${escapeHtml(lang.detail)}</p>
+            </article>
+          `
+        )
+        .join("");
+    }
 
     // Projects
     refs.projectsIndex.textContent = t.projects.index;
@@ -261,17 +359,50 @@
     refs.copyEmailBtn.textContent = t.contact.copyBtn;
     refs.copyEmailBtn.classList.remove("is-copied");
     refs.contactSocialsLabel.textContent = t.contact.socialsLabel;
+
+    // Contact social cards with icons & handles
     refs.socialList.innerHTML = DATA.profile.socials
       .map(
         (social) => `
           <li>
-            <a href="${escapeHtml(social.url)}" target="_blank" rel="noopener noreferrer">
-              ${escapeHtml(social.label)}
+            <a
+              href="${escapeHtml(social.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-card social-${escapeHtml(social.id)}"
+            >
+              <span class="social-link-icon" aria-hidden="true">${renderSocialIconMarkup(social)}</span>
+              <span class="social-link-text">
+                <span class="social-link-label">${escapeHtml(social.label)}</span>
+                ${social.handle ? `<span class="social-link-handle mono">${escapeHtml(social.handle)}</span>` : ""}
+              </span>
             </a>
           </li>
         `
       )
       .join("");
+
+    // Footer compact social icon row
+    if (refs.footerSocials) {
+      refs.footerSocials.innerHTML = DATA.profile.socials
+        .map(
+          (social) => `
+            <li>
+              <a
+                href="${escapeHtml(social.url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link social-${escapeHtml(social.id)}"
+                title="${escapeHtml(social.label)}"
+                aria-label="${escapeHtml(social.label)}"
+              >
+                ${renderSocialIconMarkup(social)}
+              </a>
+            </li>
+          `
+        )
+        .join("");
+    }
 
     // Form labels & placeholders
     refs.labelName.textContent = t.contact.form.nameLabel;
